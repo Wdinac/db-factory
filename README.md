@@ -29,8 +29,7 @@ A escolha é feita dinamicamente pela Factory.
 ```bash
 javac br/fatec/**/*.java
 ```
-2.
-Execute:
+2. Execute:
 ```
 java br.fatec.cliente.Cliente
 ```
